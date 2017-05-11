@@ -1,6 +1,6 @@
 Welcome to the pixi-sound wiki!
 
-### PixiAnimate Integrating
+### PixiAnimate Integration
 
 PixiAnimate is a [runtime](https://github.com/jiborobot/pixi-animate) and [extension](https://github.com/jiborobot/pixi-animate-extension) for Adobe Animate 2015+ which exports Pixi.js content. PixiAnimate supports dispatching audio play events, but doesn't actually play the audio file. Too hook-up **pixi-sound** to play audio files, simply add this:
 
