@@ -1,12 +1,10 @@
-Just a little fast tips for who like me search and want manage spriteAudio with a sofware.
-If like me your audio source files are from pro like `https://www.boomlibrary.com/`
-All file are mixed with multi sound.
+Here’s a brief tutorial for generating audio sprites from Audacity instead of manually creating the start and end times by hand.
 
 ## Steps
 
-1. [Download](https://www.audacityteam.org/) **Audacity** it free and open-source.
+1. [Download](https://www.audacityteam.org/) **Audacity** it’s free and open-source.
 
-2. Open you audio file in Audacity
+2. Open your audio file in Audacity
 
 3. Select and highlight a region you want to make a sprite
 ![image](https://user-images.githubusercontent.com/24865815/56443383-6342a400-62c2-11e9-801c-053b1ef30f0b.png)
