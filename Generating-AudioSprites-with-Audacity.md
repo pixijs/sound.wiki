@@ -25,7 +25,7 @@ Here’s a brief tutorial for generating audio sprites from Audacity instead of 
 ```js
 const data = require('fs').readFileSync(process.argv[2], 'utf8');
 const result = {};
-data.split('\n')
+data.split(/[\n\r]+/)
   .filter(line => !!line)
   .map(line => line.split('\t'))
   .forEach(([start, end, name]) => result[name] = { start, end });
@@ -37,7 +37,7 @@ node convert.js labels-from-audacity.txt
 
 Alternatively, you can use this one-liner.
 ```shell
-node -e 'const o={};require("fs").readFileSync(process.argv[1],"utf8").split("\n").filter(l=>!!l).map(l=>l.split("\t")).forEach(([l,r,t])=>o[t]={start:l,end:r}),console.log(JSON.stringify(o,null,"  "))' labels-from-audacity.txt
+node -e 'const o={};require("fs").readFileSync(process.argv[1],"utf8").split(/[\n\r]+/).filter(l=>!!l).map(l=>l.split("\t")).forEach(([l,r,t])=>o[t]={start:l,end:r}),console.log(JSON.stringify(o,null,"  "))' labels-from-audacity.txt
 ```
 
 Should return an object like this:
